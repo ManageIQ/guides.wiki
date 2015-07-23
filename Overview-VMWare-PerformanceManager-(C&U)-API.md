@@ -1,4 +1,4 @@
-### PerformanceManager Object
+# PerformanceManager Object
 
 ManageIQ uses the
  [VMWare PerformanceManager]
@@ -11,33 +11,33 @@ entities such as:
 * clusters
 * resource pools
 
-### VMWare _**Unintuitive**_ Terms Defined:
+# VMWare _**Unintuitive**_ Terms Defined:
 
-## Performance Providers:
+### Performance Providers:
 Managed entities capable of returning performance metrics
 
-## Performance Counter:
+### Performance Counter:
 A unit of collectable information
 
-## ConterID
+### ConterID
 Integer that identifies a "Performance Counter". Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
 
-## Performance Metric:
+### Performance Metric:
 The Data Collected
 
-## MetricID
+### MetricID
 Integer that identifies a "Performance Metric"
 consists of:
 
 * ConterID - Integer that Identifies a "Performance Counter"
 * InstanceID - Name of the instance, e.g.: CPU "0" or disk "A"  Could be multiple InstanceIDs
 
-## Performance Group:
+### Performance Group:
 A collection of "Performance Counters"
 
 Supported counter groups are: cpu, memory, network, disk, system, rescpu and drs
 
-## Performance Counter Categories:
+### Performance Counter Categories:
 
 Each "Performance Counter" contains information in the following categories
 
