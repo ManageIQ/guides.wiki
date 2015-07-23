@@ -1,6 +1,9 @@
 ### PerformanceManager Object
 
-ManageIQ uses the VMWare PerformanceManager to collect Capacity and Utilization data.
+ManageIQ uses the
+ [VMWare PerformanceManager]
+ (https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuid/vim.PerformanceManager.html)
+to collect Capacity and Utilization data.
 The PerformanceManager object manages collected performance statistics from various
 entities such as:
 * hosts
