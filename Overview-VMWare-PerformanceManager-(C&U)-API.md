@@ -63,10 +63,10 @@ e.g.: For group CPU:
 ### The performance counters and categorie tables
 
 Tables showing the _name_, _collection level_, _categories_, and _values_ for counters:
-    [CPU](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu.html)
-    [ResCpu](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu2.html)
-    [Memory](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/mem.html)
-    [Network](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/network.html)
-    [Disk](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/disk.html)
-    [System](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/system.html)
-    [ClusterServices](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/clusterService.html)
+*     [CPU](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu.html)
+*     [ResCpu](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu2.html)
+*     [Memory](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/mem.html)
+*     [Network](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/network.html)
+*     [Disk](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/disk.html)
+*     [System](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/system.html)
+*     [ClusterServices](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/clusterService.html)
