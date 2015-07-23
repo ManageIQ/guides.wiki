@@ -16,14 +16,14 @@ entities such as:
 VMWare's PerformanceManager Object is described using unintuitive terminology. Some of which is:
 
 ### Performance Providers:
-Managed entities capable of returning performance data.
-
 ***
+Managed entities capable of returning performance data.  
 
-  **AKA:**  The _Object_ Performance data is being collected from.
+
+**AKA:**  The _Object_ Performance data is being collected from.
 
 ### Performance Counter:
-
+***
 A unit of collectable information
 
   **AKA:** The Performance _Data_ being collected.
