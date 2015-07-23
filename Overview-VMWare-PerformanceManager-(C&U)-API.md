@@ -1,6 +1,13 @@
-### Overview VMWare Performance Manager (Capacity and Utilization) API
-* [[Build Process Downstream Product Release]]  
-* [[Build Process Upstream Open-Source]]
+### PerformanceManager Object
+
+ManageIQ uses the VMWare PerformanceManager to collect Capacity and Utilization data.
+The PerformanceManager object manages collected performance statistics from various
+entities such as:
+* hosts
+* virtual machines
+* clusters
+* resource pools
+
 
 ### Brewmaster and Brewery Tools
 * [Issues Reported by Brewmaster](https://github.com/ManageIQ/cfme_build/wiki/builder_app_how_to)
