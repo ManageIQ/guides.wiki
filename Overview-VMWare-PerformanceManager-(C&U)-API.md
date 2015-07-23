@@ -75,4 +75,10 @@ Tables showing the _name_, _collection level_, _categories_, and _values_ for co
 * [System](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/system.html)
 * [ClusterServices](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/clusterService.html)
 
-### ThePerformanceManager Object API  ManageIQ 
+### ThePerformanceManager Object API used by ManageIQ 
+***
+Bob
+---
+Betty
+,,,
+Sue
