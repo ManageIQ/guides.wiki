@@ -8,7 +8,7 @@ entities such as:
 * clusters
 * resource pools
 
-# VMWare _**Unintuitive**_ Terms Defined:
+# VMWare's _**Unintuitive**_ Terms Defined:
 
 VMWare's PerformanceManager Object is described using unintuitive terminology. Some of which is:
 
@@ -21,7 +21,10 @@ Managed entities capable of returning performance data.
 
 ### Performance Counter:
 ***
-A unit of collectable information
+A unit of collectable information, represented by a **CounterID**
+
+  **ConterID**
+  Can be an integer or a dotted string notation "group.name.type" e.g. cpu.usage.min
 
   **AKA:** The Performance _Data_ being collected.
 
