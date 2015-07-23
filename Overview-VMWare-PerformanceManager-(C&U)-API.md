@@ -10,7 +10,7 @@ entities such as:
 
 # VMWare's _**Unintuitive**_ Terms Defined:
 
-VMWare's PerformanceManager Object is described using unintuitive terminology. Some of which is:
+VMWare's PerformanceManager Object is described using unintuitive terminology. Below is an attempt to clarify.
 
 ### Performance Providers:
 ***
