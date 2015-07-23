@@ -16,7 +16,6 @@ VMWare's PerformanceManager Object is described using unintuitive terminology. S
 ***
 Managed entities capable of returning performance data.  
 
-
 **AKA:**  The _Object_ Performance data is being collected from.
 
 ### Performance Counter:
@@ -56,14 +55,29 @@ Supported counter groups are:
 
 Each "Performance Counter" contains information in the following categories
 
-* unit
+* unit (e.g. milliseconds, kilobytes) 
 * description
 * type (delta, absolute, rate...)
 * rollup type (average, min, max, summation)
 * level (min at which "Performance Counter" will be collected by VirtualCenter)
 
+### Performance Counter Values
 
-### Background Information
-* [[Get Up to Speed]]
-* [[Build Process and Versions and Puddles and BZs]]
- 
+Each Performance Counter is described by _Group Name_**.**_Instance_**.**_Counter Name_  
+
+e.g.: For group CPU:
+* CPU.3.usage.unit
+* CPU.3.usage.description
+* CPU.3.usage.type
+* CPU.3.usage.rollup type
+* CPU.3.usage.level
+
+The performance counters and categories for each counter data object type are listed in the tables associated with the following links:
+
+    CPU
+    ResCpu
+    Memory
+    Network
+    Disk
+    System
+    ClusterServices 
