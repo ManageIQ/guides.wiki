@@ -43,7 +43,14 @@ Identifies a "Performance Metric" consists of:
 ### Performance Group:
 A collection of "Performance Counters"
 
-Supported counter groups are: cpu, memory, network, disk, system, rescpu and drs
+Supported counter groups are:
+* cpu
+* memory
+* network
+* disk
+* system
+* rescpu
+* drs
 
 ### Performance Counter Categories:
 
