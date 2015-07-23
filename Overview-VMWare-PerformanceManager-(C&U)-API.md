@@ -77,8 +77,4 @@ Tables showing the _name_, _collection level_, _categories_, and _values_ for co
 
 ### ThePerformanceManager Object API used by ManageIQ 
 ***
-Bob
----
-Betty
-,,,
-Sue
+ManageIQ interfaces with the VMWare SOAP API via the _pending_ [VMWareWebServices](https://github.com/ManageIQ/manageiq/tree/master/gems/pending/VMwareWebService) gem. _Pending_ because it is not yet released to Rubygems.org
