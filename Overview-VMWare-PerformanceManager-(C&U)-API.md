@@ -3,6 +3,7 @@
 ManageIQ uses the [VMWare PerformanceManager](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/vim.PerformanceManager.html) to collect Capacity and Utilization data.
 The PerformanceManager object manages collected performance statistics from various
 entities such as:
+
 * hosts
 * virtual machines
 * clusters
@@ -40,6 +41,7 @@ Identifies a "Performance Metric" consists of:
 * InstanceID - instance, e.g.: CPU "0" or disk "A"
 
 ### Performance Counter Categories:
+***
 
 Each _Performance Counter_ contains information in the following categories
 
@@ -50,6 +52,7 @@ Each _Performance Counter_ contains information in the following categories
 * level (min at which "Performance Counter" will be collected by VirtualCenter)
 
 ### Performance Counter Values
+***
 
 Each Performance Counter is described by _Group Name_**.**_Instance_**.**_Counter Name_  
 
@@ -60,7 +63,8 @@ e.g.: For group CPU:
 * CPU.3.usage.rollup type
 * CPU.3.usage.level
 
-### The performance counters and categorie tables
+### The performance counters categories:
+***
 
 Tables showing the _name_, _collection level_, _categories_, and _values_ for counters:
 * [CPU](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu.html)
@@ -70,3 +74,5 @@ Tables showing the _name_, _collection level_, _categories_, and _values_ for co
 * [Disk](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/disk.html)
 * [System](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/system.html)
 * [ClusterServices](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/clusterService.html)
+
+### ThePerformanceManager Object API  ManageIQ 
