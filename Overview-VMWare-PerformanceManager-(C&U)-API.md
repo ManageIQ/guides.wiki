@@ -13,14 +13,20 @@ entities such as:
 
 # VMWare _**Unintuitive**_ Terms Defined:
 
+VMWare's PerformanceManager Object is described using unintuitive terminology. Some of which is:
+
 ### Performance Providers:
-Managed entities capable of returning performance metrics
+Managed entities capable of returning performance metrics.
+
+  AKA:  The _Thing_ data is being collected from.
 
 ### Performance Counter:
 A unit of collectable information
 
+  AKA: The _Data_ being collected.
+
 ### ConterID
-Integer that identifies a "Performance Counter". Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
+Integer that identifies a `Performance Counter`. Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
 
 ### Performance Metric:
 The Data Collected
