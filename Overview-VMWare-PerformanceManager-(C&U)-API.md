@@ -39,21 +39,9 @@ Identifies a "Performance Metric" consists of:
 * ConterID - name
 * InstanceID - instance, e.g.: CPU "0" or disk "A"
 
-### Performance Group:
-A collection of "Performance Counters"
-
-Supported counter groups are:
-* cpu
-* memory
-* network
-* disk
-* system
-* rescpu
-* drs
-
 ### Performance Counter Categories:
 
-Each "Performance Counter" contains information in the following categories
+Each _Performance Counter_ contains information in the following categories
 
 * unit (e.g. milliseconds, kilobytes) 
 * description
@@ -72,12 +60,13 @@ e.g.: For group CPU:
 * CPU.3.usage.rollup type
 * CPU.3.usage.level
 
-The performance counters and categories for each counter data object type are listed in the tables associated with the following links:
+### The performance counters and categorie tables
 
-    CPU
-    ResCpu
-    Memory
-    Network
-    Disk
-    System
-    ClusterServices 
+Tables showing the _name_, _collection level_, _categories_, and _values_ for counters:
+    [CPU](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu.html)
+    [ResCpu](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/cpu2.html)
+    [Memory](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/mem.html)
+    [Network](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/network.html)
+    [Disk](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/disk.html)
+    [System](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/system.html)
+    [ClusterServices](https://www.vmware.com/support/developer/vc-sdk/visdk25pubs/ReferenceGuide/clusterService.html)
