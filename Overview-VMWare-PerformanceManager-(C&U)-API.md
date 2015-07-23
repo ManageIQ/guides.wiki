@@ -16,17 +16,17 @@ entities such as:
 VMWare's PerformanceManager Object is described using unintuitive terminology. Some of which is:
 
 ### Performance Providers:
-Managed entities capable of returning performance metrics.
+Managed entities capable of returning performance data.
 
-  AKA:  The _Thing_ data is being collected from.
+  AKA:  The _Object_ Performance data is being collected from.
 
 ### Performance Counter:
 A unit of collectable information
 
-  AKA: The _Data_ being collected.
+  AKA: The Performance _Data_ being collected.
 
-### ConterID
-Integer that identifies a `Performance Counter`. Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
+  **ConterID**
+  An integer that identifies a `Performance Counter`. Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
 
 ### Performance Metric:
 The Data Collected
