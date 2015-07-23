@@ -11,10 +11,42 @@ entities such as:
 * clusters
 * resource pools
 
+### VMWare _**Unintuitive**_ Terms Defined:
 
-### Brewmaster and Brewery Tools
-* [Issues Reported by Brewmaster](https://github.com/ManageIQ/cfme_build/wiki/builder_app_how_to)
-* [[Brewery Build Machines]]
+## Performance Providers:
+Managed entities capable of returning performance metrics
+
+## Performance Counter:
+A unit of collectable information
+
+## ConterID
+Integer that identifies a "Performance Counter". Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
+
+## Performance Metric:
+The Data Collected
+
+## MetricID
+Integer that identifies a "Performance Metric"
+consists of:
+
+* ConterID - Integer that Identifies a "Performance Counter"
+* InstanceID - Name of the instance, e.g.: CPU "0" or disk "A"  Could be multiple InstanceIDs
+
+## Performance Group:
+A collection of "Performance Counters"
+
+Supported counter groups are: cpu, memory, network, disk, system, rescpu and drs
+
+## Performance Counter Categories:
+
+Each "Performance Counter" contains information in the following categories
+
+* unit
+* description
+* type (delta, absolute, rate...)
+* rollup type (average, min, max, summation)
+* level (min at which "Performance Counter" will be collected by VirtualCenter)
+
 
 ### Background Information
 * [[Get Up to Speed]]
