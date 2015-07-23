@@ -21,25 +21,24 @@ Managed entities capable of returning performance data.
 
 ### Performance Counter:
 ***
-A unit of collectable information, represented by a **CounterID**
+A name of a unit of collectable information, represented by a **CounterID**
+
+  **AKA:** The _Name_ of the Performance data being collected.
 
   **ConterID**
   Can be an integer or a dotted string notation "group.name.type" e.g. cpu.usage.min
 
+### Performance Metric:
+***
+The information being collected, represented by a **MetricID**
+
   **AKA:** The Performance _Data_ being collected.
 
-  **ConterID**
-  An integer that identifies a `Performance Counter`. Represented with dotted string notation "group.name.type" e.g. cpu.usage.min
+  **MetricID**
+Identifies a "Performance Metric" consists of:
 
-### Performance Metric:
-The Data Collected
-
-### MetricID
-Integer that identifies a "Performance Metric"
-consists of:
-
-* ConterID - Integer that Identifies a "Performance Counter"
-* InstanceID - Name of the instance, e.g.: CPU "0" or disk "A"  Could be multiple InstanceIDs
+* ConterID - name
+* InstanceID - instance, e.g.: CPU "0" or disk "A"
 
 ### Performance Group:
 A collection of "Performance Counters"
