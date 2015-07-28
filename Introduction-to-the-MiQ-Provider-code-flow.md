@@ -88,5 +88,7 @@ vmdb/app/modesl/ems_refresh/parsers/rhevm.rb
 https://github.com/ManageIQ/manageiq/blob/master/vmdb/app/models/ems_refresh/refreshers/rhevm_refresher.rb
 
 https://github.com/ManageIQ/manageiq/blob/master/vmdb/app/models/ems_refresh/save_inventory.rb
+
+The above code is beening reorganized to be under: app/models/manageiq/providers/.....
 ```
 
