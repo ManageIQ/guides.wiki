@@ -90,5 +90,8 @@ https://github.com/ManageIQ/manageiq/blob/master/vmdb/app/models/ems_refresh/ref
 https://github.com/ManageIQ/manageiq/blob/master/vmdb/app/models/ems_refresh/save_inventory.rb
 
 The above code is beening reorganized to be under: app/models/manageiq/providers/.....
+
+https://github.com/ManageIQ/manageiq/blob/master/app/models/manageiq/providers/redhat/infra_manager/refresh_parser.rb
+
 ```
 
